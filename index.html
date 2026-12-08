@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- Analytics: add LCF's own GA4 tag here (tracking stays in LCF's account) -->
+<title>Donate Zakat to LCF Pakistan | Free Therapy, Hearing Care & Wheelchairs in Sindh</title>
+<meta name="description" content="Abilities Beyond Barriers. Give Zakat or Sadaqah to LCF Pakistan and fund free therapy, hearing diagnosis and wheelchairs for children and adults across Sindh. FBR tax-exempt, Shariah-verified Zakat.">
+<link rel="icon" type="image/png" href="assets/favicon.png">
+<meta property="og:title" content="Abilities Beyond Barriers — Donate to LCF Pakistan">
+<meta property="og:description" content="Give Zakat or Sadaqah to The Life Changing Foundation: free therapy, hearing care and wheelchairs across Sindh.">
+<meta property="og:image" content="assets/impact-poster.jpg">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;500;600;700&family=Noto+Nastaliq+Urdu:wght@500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --navy:#0d1d3a; --navy-2:#132a52; --teal:#0b9ea3; --teal-d:#087f84; --cyan-soft:#e3f5f6;
+  --orange:#f28c28; --orange-d:#d9741a; --cream:#f7f8fa; --line:#dde3ea; --ink:#0d1d3a; --muted:#5a6478;
+  --r:14px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Inter,system-ui,-apple-system,"Segoe UI",Arial,sans-serif;color:var(--ink);background:var(--cream);line-height:1.55;font-size:16px}
+h1,h2,h3{font-family:Fraunces,Georgia,serif;line-height:1.15;letter-spacing:-.01em}
+.wrap{max-width:1160px;margin:0 auto;padding:0 24px}
+.concept{background:#111;color:#eee;font-size:13px;text-align:center;padding:8px 16px}
+.concept b{color:var(--orange)}
+header{background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:20}
+header .wrap{display:flex;align-items:center;justify-content:space-between;height:68px}
+.logo{display:flex;align-items:center;gap:10px;font-weight:700;text-decoration:none;color:var(--ink)}
+.logo .mark{width:38px;height:38px;border-radius:10px;background:var(--navy);color:#fff;display:grid;place-items:center;font-family:Fraunces,serif;font-size:15px;border-bottom:3px solid var(--teal)}
+.logo small{display:block;font-weight:500;color:var(--muted);font-size:12px}
+nav{display:flex;gap:26px;align-items:center;font-size:15px}
+nav a{text-decoration:none;color:var(--ink)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:0;border-radius:999px;font-weight:700;cursor:pointer;text-decoration:none;font-family:inherit}
+.btn-o{background:var(--orange);color:#1d1003;padding:11px 22px;font-size:15px}
+.btn-o:hover{background:var(--orange-d)}
+.btn-t{background:var(--teal);color:#fff;padding:11px 22px;font-size:15px}
+
+.hero{background:radial-gradient(1200px 500px at 85% -10%,rgba(11,158,163,.35),transparent 60%),linear-gradient(180deg,var(--navy),var(--navy-2));color:#fff;padding:54px 0 72px}
+.hero .wrap{display:grid;grid-template-columns:1.05fr .95fr;gap:48px;align-items:start}
+.eyebrow{display:inline-flex;gap:8px;align-items:center;background:rgba(11,158,163,.18);border:1px solid rgba(11,158,163,.6);padding:6px 12px;border-radius:999px;font-size:13px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;color:#bdf0f1}
+.hero h1{font-size:50px;margin:18px 0 14px}
+.hero h1 em{font-style:normal;color:var(--orange)}
+.lead{font-size:19px;opacity:.92;max-width:540px}
+.urdu{font-family:"Noto Nastaliq Urdu",serif;direction:rtl;font-size:20px;opacity:.9;margin-top:16px;line-height:2.1}
+.big{margin-top:26px;display:flex;align-items:baseline;gap:14px;flex-wrap:wrap}
+.big b{font-family:Fraunces,serif;font-size:56px;color:var(--orange);line-height:1}
+.big span{font-size:16px;opacity:.9}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-top:20px}
+.stat{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.16);border-radius:12px;padding:12px}
+.stat b{display:block;font-family:Fraunces,serif;font-size:24px;color:#9fe6e8}
+.stat span{font-size:12.5px;opacity:.85;line-height:1.35;display:block}
+.video{margin-top:22px;border-radius:var(--r);height:170px;background:repeating-linear-gradient(45deg,rgba(255,255,255,.05) 0 14px,rgba(255,255,255,.02) 14px 28px);border:1.5px dashed rgba(255,255,255,.35);display:grid;place-items:center;text-align:center;font-size:14px;padding:18px}
+.video .play{width:46px;height:46px;border-radius:50%;background:var(--orange);display:grid;place-items:center;margin:0 auto 8px;color:#1d1003;font-size:18px}
+
+.card{background:#fff;color:var(--ink);border-radius:20px;box-shadow:0 24px 60px rgba(0,0,0,.3);padding:26px}
+.card h2{font-size:26px}
+.card .sub{color:var(--muted);font-size:14px;margin:4px 0 14px}
+.label{font-size:12.5px;font-weight:700;text-transform:uppercase;letter-spacing:.05em;color:var(--muted);margin:14px 0 8px}
+.types{display:flex;gap:8px;flex-wrap:wrap}
+.chip{border:1.5px solid var(--line);background:#fff;border-radius:999px;padding:8px 14px;font-weight:600;font-size:14px;cursor:pointer;font-family:inherit;color:var(--ink)}
+.chip.on{border-color:var(--teal);background:var(--cyan-soft);color:var(--teal-d)}
+.tiers{display:grid;gap:8px}
+.tier{display:flex;align-items:center;gap:14px;border:1.5px solid var(--line);border-radius:12px;padding:12px 14px;cursor:pointer;background:#fff;text-align:left;font-family:inherit;color:var(--ink);width:100%}
+.tier .ic{width:38px;height:38px;flex:none;border-radius:10px;background:var(--cyan-soft);display:grid;place-items:center;font-size:18px}
+.tier b{display:block;font-size:17px}
+.tier span{font-size:13.5px;color:var(--muted)}
+.tier.on{border-color:var(--teal);background:var(--cyan-soft);box-shadow:inset 0 0 0 1px var(--teal)}
+.custom{display:flex;align-items:center;border:1.5px solid var(--line);border-radius:12px;padding:0 14px}
+.custom span{font-weight:700;color:var(--muted)}
+.custom input{border:0;outline:0;padding:11px 8px;font-size:16px;width:100%;font-family:inherit}
+.steps3{margin-top:16px;border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.st{display:flex;gap:12px;padding:12px 14px;border-bottom:1px solid var(--line);align-items:flex-start}
+.st:last-child{border-bottom:0}
+.st .n{width:26px;height:26px;flex:none;border-radius:50%;background:var(--navy);color:#fff;display:grid;place-items:center;font-size:13px;font-weight:700}
+.st b{display:block;font-size:14.5px}
+.st .small{font-size:13px;color:var(--muted)}
+.iban{display:flex;align-items:center;gap:8px;margin-top:6px;flex-wrap:wrap}
+.iban code{background:var(--cream);border:1px solid var(--line);padding:5px 9px;border-radius:8px;font-size:13.5px;letter-spacing:.03em}
+.copy{font-size:12px;border:1px solid var(--teal);color:var(--teal-d);background:#fff;border-radius:8px;padding:5px 10px;cursor:pointer;font-weight:600}
+.wa{width:100%;margin-top:14px;padding:15px;font-size:16.5px;background:#1fa855;color:#fff}
+.secure{display:flex;justify-content:center;gap:14px;flex-wrap:wrap;margin-top:10px;font-size:12.5px;color:var(--muted)}
+
+.trust{background:#fff;border-bottom:1px solid var(--line)}
+.trust .wrap{display:grid;grid-template-columns:repeat(4,1fr)}
+.t{padding:20px 14px;border-right:1px solid var(--line);display:flex;gap:10px;align-items:flex-start}
+.t:last-child{border-right:0}
+.t .ic{width:38px;height:38px;flex:none;border-radius:10px;background:var(--cyan-soft);display:grid;place-items:center;font-size:17px}
+.t b{display:block;font-size:14px}
+.t span{font-size:12.5px;color:var(--muted)}
+
+section{padding:70px 0}
+.sec-head{max-width:700px;margin-bottom:32px}
+.k{color:var(--orange-d);font-weight:700;font-size:13px;letter-spacing:.08em;text-transform:uppercase}
+.sec-head h2{font-size:38px;margin:8px 0 10px}
+.sec-head p{color:var(--muted);font-size:17px}
+
+.grid4{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.gcard{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:22px;border-top:4px solid var(--teal)}
+.gcard b.n{font-family:Fraunces,serif;font-size:36px;color:var(--navy);display:block}
+.gcard p{font-size:14.5px;color:var(--muted);margin-top:4px}
+
+.nrc{background:var(--navy);color:#fff}
+.nrc .wrap{display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:center}
+.nrc .sec-head p{color:#c9d3e6}
+.pills{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 22px}
+.pill{border:1px solid rgba(11,158,163,.7);color:#bdf0f1;border-radius:999px;padding:7px 14px;font-weight:600;font-size:14px}
+.ph{border-radius:20px;height:330px;background:repeating-linear-gradient(45deg,rgba(255,255,255,.05) 0 14px,rgba(255,255,255,.02) 14px 28px);border:1.5px dashed rgba(255,255,255,.35);display:grid;place-items:center;text-align:center;padding:30px;font-size:14px;color:#c9d3e6;position:relative}
+.board{position:absolute;bottom:18px;left:18px;right:18px;background:var(--teal);color:#fff;border-radius:12px;padding:12px 16px;font-weight:700;font-size:15px;text-align:left}
+
+.mob{display:grid;grid-template-columns:1.1fr .9fr;gap:44px;align-items:center}
+.mob blockquote{font-family:Fraunces,serif;font-size:32px;line-height:1.25}
+.mob p{color:var(--muted);font-size:17px;margin:16px 0 22px}
+.poster{width:100%;max-width:460px;border-radius:18px;box-shadow:0 18px 40px rgba(0,0,0,.25);justify-self:center;display:block}
+.ph2{height:300px;border-radius:20px;background:repeating-linear-gradient(45deg,#e6ebf1 0 14px,#f1f4f7 14px 28px);border:1.5px dashed #b8c3d1;display:grid;place-items:center;text-align:center;color:var(--muted);padding:30px;font-size:14px}
+
+.zakat{background:var(--cyan-soft)}
+.zakat .wrap{display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:center}
+ol.zs{list-style:none;counter-reset:s}
+ol.zs li{counter-increment:s;position:relative;padding:0 0 20px 54px}
+ol.zs li:before{content:counter(s);position:absolute;left:0;top:0;width:38px;height:38px;border-radius:50%;background:var(--teal);color:#fff;display:grid;place-items:center;font-weight:700}
+ol.zs b{display:block}
+ol.zs span{color:var(--muted);font-size:15px}
+
+.faq details{background:#fff;border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin-bottom:10px}
+.faq summary{font-weight:600;cursor:pointer}
+.faq p{margin-top:8px;color:var(--muted);font-size:15px}
+
+footer{background:var(--navy);color:#c9d3e6;padding:38px 0;font-size:14px;border-top:4px solid var(--teal)}
+footer .wrap{display:flex;justify-content:space-between;gap:30px;flex-wrap:wrap}
+footer b{color:#fff}
+.made{display:flex;align-items:center;gap:12px;width:100%;padding-bottom:16px;border-bottom:1px solid rgba(255,255,255,.15);margin-bottom:6px}
+.made img{background:#fff;border-radius:8px;padding:4px}
+.logo img{border-radius:50%}
+.sticky{display:none}
+@media (max-width:900px){
+  nav a:not(.btn){display:none}
+  .hero .wrap,.zakat .wrap,.nrc .wrap,.mob{grid-template-columns:1fr}
+  .hero h1{font-size:36px}
+  .stats,.grid4{grid-template-columns:1fr 1fr}
+  .trust .wrap{grid-template-columns:1fr 1fr}
+  .t{border-right:0;border-bottom:1px solid var(--line)}
+  .sticky{display:block;position:fixed;bottom:0;left:0;right:0;padding:12px 16px;background:#fff;border-top:1px solid var(--line);z-index:30}
+  .sticky a{width:100%;padding:14px}
+}
+</style>
+</head>
+<body>
+
+<div class="concept"><b>Abilities Beyond Barriers</b> — campaign page by Greenwich University students (Greenwich Works) for The Life Changing Foundation. Bank details match LCF's official page: <a href="https://lcf.org.pk/donation/" style="color:#9fe6e8">lcf.org.pk/donation</a></div>
+
+<header>
+  <div class="wrap">
+    <a class="logo" href="https://lcf.org.pk/"><img src="assets/lcf-logo.png" alt="The Life Changing Foundation logo" width="44" height="44"><div>LCF Pakistan<small>The Life Changing Foundation</small></div></a>
+    <nav>
+      <a href="#impact">Impact</a>
+      <a href="#nrc">NRC Karachi</a>
+      <a href="#zakat">Zakat</a>
+      <a href="#faq">FAQ</a>
+      <a class="btn btn-o" href="#give">Donate</a>
+    </nav>
+  </div>
+</header>
+
+<div class="hero" id="give">
+  <div class="wrap">
+    <div>
+      <span class="eyebrow">♿ Abilities Beyond Barriers</span>
+      <h1>Disability isn't inability. <em>Lack of access is.</em></h1>
+      <p class="lead">Turn compassion into mobility and independence. Your Zakat or donation funds free therapy, hearing care and mobility aids for children and adults across Sindh.</p>
+      <p class="urdu">آپ کی شراکت سے یہ سفر مزید مضبوط بن سکتا ہے</p>
+      <div class="big"><b>24,165+</b><span>lives transformed across 8 districts of Sindh</span></div>
+      <div class="stats">
+        <div class="stat"><b>1,311+</b><span>children in free rehabilitation</span></div>
+        <div class="stat"><b>356+</b><span>free BERA &amp; PTA hearing tests</span></div>
+        <div class="stat"><b>843+</b><span>disability certificates &amp; special CNICs</span></div>
+        <div class="stat"><b>207+</b><span>wheelchairs, hearing aids &amp; devices</span></div>
+      </div>
+    </div>
+
+    <div class="card" aria-label="Donation form">
+      <h2>Choose your impact</h2>
+      <p class="sub">Pick an amount in 3 seconds, transfer, then send your slip on WhatsApp.</p>
+
+      <div class="label">Type of giving</div>
+      <div class="types" id="types">
+        <button class="chip on">Zakat</button>
+        <button class="chip">Sadaqah</button>
+        <button class="chip">General donation</button>
+      </div>
+
+      <div class="label">Amount (PKR)</div>
+      <div class="tiers" id="tiers">
+        <button class="tier on" data-v="3000"><span class="ic">🗣️</span><div><b>PKR 3,000</b><span>Sponsors 1 week of speech or physiotherapy for a child</span></div></button>
+        <button class="tier" data-v="10000"><span class="ic">👂</span><div><b>PKR 10,000</b><span>Funds a complete early hearing diagnosis (BERA &amp; PTA)</span></div></button>
+        <button class="tier" data-v="25000"><span class="ic">♿</span><div><b>PKR 25,000</b><span>Provides a custom wheelchair or mobility aid</span></div></button>
+        <div class="custom"><span>Rs</span><input id="customAmt" type="number" min="500" placeholder="Other amount" aria-label="Other amount in rupees"></div>
+      </div>
+
+      <div class="steps3">
+        <div class="st"><div class="n">1</div><div><b>Transfer <span id="amtLbl">PKR 3,000</span> to LCF's UBL account</b>
+          <div class="small">The Life Changing Foundation · UBL, Stratchen Road Branch, Karachi</div>
+          <div class="iban"><code id="ibanTxt">PK82 UNIL 0109 0003 4455 8445</code><button class="copy" data-copy="PK82UNIL0109000344558445">Copy IBAN</button></div>
+          <div class="iban"><code>A/C 0367344558445</code><button class="copy" data-copy="0367344558445">Copy A/C</button><span class="small">Branch code 0367 · SWIFT UNILPKKA</span></div></div></div>
+        <div class="st"><div class="n">2</div><div><b>Send your slip on WhatsApp</b><div class="small">+92 300 0110575: your amount and giving type are filled in for you. Attach your slip.</div></div></div>
+        <div class="st"><div class="n">3</div><div><b>Get your receipt &amp; tax certificate</b><div class="small">Zakat is kept separate and receipted as Zakat.</div></div></div>
+      </div>
+
+      <a class="btn wa" id="waBtn" href="https://wa.me/923000110575" target="_blank" rel="noopener">Send slip on WhatsApp →</a>
+      <div class="secure"><span>🧾 Tax-exempt receipts</span><span>☪️ Zakat kept separate</span><span>🏦 Official LCF account</span></div>
+    </div>
+  </div>
+</div>
+
+<div class="trust">
+  <div class="wrap">
+    <div class="t"><div class="ic">🧾</div><div><b>Tax-exempt</b><span>Income tax exemption, per LCF</span></div></div>
+    <div class="t"><div class="ic">☪️</div><div><b>Shariah-compliant</b><span>Zakat kept separate &amp; receipted</span></div></div>
+        <div class="t"><div class="ic">🏛️</div><div><b>DEPD Sindh partner</b><span>Partner centres in Gambat, Hingorja &amp; Sukkur</span></div></div>
+    <div class="t"><div class="ic">📜</div><div><b>Registered NGO</b><span>Societies Act, Reg. No. SK/2006</span></div></div>
+  </div>
+</div>
+
+<section id="impact">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="k">By the numbers</div>
+      <h2>24,165+ lives transformed across 8 districts of Sindh</h2>
+      <p>Free care delivered through LCF's centres in Karachi, Gambat and Hingorja, and through One-Window disability camps.</p>
+    </div>
+    <div class="grid4">
+      <div class="gcard"><b class="n">1,311+</b><p>Children enrolled in free rehabilitation in Karachi, Gambat &amp; Hingorja</p></div>
+      <div class="gcard"><b class="n">356+</b><p>Free BERA &amp; PTA hearing assessments conducted</p></div>
+      <div class="gcard"><b class="n">843+</b><p>Disability certificates &amp; special CNICs issued via One-Window camps</p></div>
+      <div class="gcard"><b class="n">207+</b><p>Wheelchairs, hearing aids &amp; mobility devices delivered</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="nrc" id="nrc">
+  <div class="wrap">
+    <div>
+      <div class="sec-head" style="margin:0">
+        <div class="k">Right here in Karachi</div>
+        <h2>Free autism &amp; neurodiversity therapy</h2>
+        <p>At LCF's Neurodiversity Rehabilitation Center in KDA Scheme 33, 80+ children receive free therapy every week.</p>
+      </div>
+      <div class="pills"><span class="pill">Speech</span><span class="pill">Occupational</span><span class="pill">Behavioural</span><span class="pill">Psychological</span></div>
+      <a class="btn btn-o" href="#give">Sponsor a child's therapy — PKR 3,000</a>
+    </div>
+    <img class="poster" src="assets/nrc-poster.jpg" alt="Campaign poster: free autism and neurodiversity therapy at NRC Karachi" loading="lazy">
+  </div>
+</section>
+
+<section>
+  <div class="wrap mob">
+    <div>
+      <div class="k">Gift of mobility</div>
+      <blockquote style="margin-top:10px">"A wheelchair doesn't just move a body. It opens a life."</blockquote>
+      <p>Hundreds of children and adults with disabilities across Sindh are still waiting for basic mobility and hearing aids. Your gift restores independence.</p>
+      <a class="btn btn-o" href="#give">Gift mobility — PKR 25,000</a>
+    </div>
+    <img class="poster" src="assets/mobility-poster.jpg" alt="Campaign poster: disability isn't inability, lack of access is" loading="lazy">
+  </div>
+</section>
+
+<section class="zakat" id="zakat">
+  <div class="wrap">
+    <div class="sec-head" style="margin:0">
+      <div class="k">100% Zakat-compliant</div>
+      <h2>Your Zakat reaches eligible people only</h2>
+      <p>Zakat is kept separate from general donations and spent only on eligible recipients.</p>
+    </div>
+    <ol class="zs">
+      <li><b>Choose "Zakat" and transfer</b><span>Use the UBL account above and send your slip on WhatsApp.</span></li>
+      <li><b>Eligibility is verified</b><span>Field teams assess each recipient household before any Zakat is spent.</span></li>
+      <li><b>You receive proof</b><span>A Zakat receipt, a tax certificate, and an impact update.</span></li>
+    </ol>
+  </div>
+</section>
+
+<section class="faq" id="faq">
+  <div class="wrap">
+    <div class="sec-head"><div class="k">Questions</div><h2>Before you give</h2></div>
+    <details open><summary>How do I get my tax certificate?</summary><p>WhatsApp your transfer slip to +92 300 0110575 and LCF sends your receipt and tax certificate back to you.</p></details>
+    <details><summary>How do I know my Zakat is used correctly?</summary><p>Choose "Zakat" when you send your slip. Zakat is kept separate from other donations and spent only on eligible recipients.</p></details>
+    <details><summary>Can I give a different amount?</summary><p>Yes. Type any amount in "Other amount"; every rupee goes to the program you choose.</p></details>
+    <details><summary>Can I donate from outside Pakistan?</summary><p>Yes, by international transfer to the same UBL account using its SWIFT code.</p></details>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="made"><img src="assets/greenwich-works.png" alt="Greenwich Works" height="40"><span>Campaign page by Greenwich University students (Greenwich Works) for The Life Changing Foundation.</span></div>
+    <div><b>LCF Pakistan — The Life Changing Foundation</b><br>Head Office: Sector 24-A, KDA Scheme 33, Karachi</div>
+    <div>WhatsApp +92 300 0110575 · (021) 34655600 · info@lcf.org.pk</div>
+  </div>
+</footer>
+
+<div class="sticky"><a class="btn btn-o" href="#give">Donate now</a></div>
+
+<script>
+let amount=3000, type='Zakat';
+const fmt=v=>Number(v).toLocaleString('en-PK');
+function update(){
+  document.getElementById('amtLbl').textContent='PKR '+fmt(amount);
+  document.getElementById('waBtn').textContent=`Send slip on WhatsApp (${type}, PKR ${fmt(amount)}) →`;
+  const msg=`Assalam o Alaikum LCF, I have transferred PKR ${fmt(amount)} as ${type} to your UBL account. My transfer slip is attached. Please send my receipt.`;
+  document.getElementById('waBtn').href='https://wa.me/923000110575?text='+encodeURIComponent(msg);
+}
+function single(sel,cb){
+  document.querySelectorAll(sel).forEach(b=>b.addEventListener('click',e=>{
+    e.preventDefault();document.querySelectorAll(sel).forEach(x=>x.classList.remove('on'));b.classList.add('on');cb&&cb(b);
+  }));
+}
+single('#tiers .tier',b=>{amount=+b.dataset.v;document.getElementById('customAmt').value='';update();});
+single('#types .chip',b=>{type=b.textContent;update();});
+document.getElementById('customAmt').addEventListener('input',e=>{const v=+e.target.value;if(v>0){amount=v;document.querySelectorAll('.tier').forEach(x=>x.classList.remove('on'));update();}});
+document.querySelectorAll('.copy').forEach(b=>b.addEventListener('click',async e=>{e.preventDefault();const t=b.dataset.copy;try{await navigator.clipboard.writeText(t);}catch(err){const x=document.createElement('textarea');x.value=t;document.body.appendChild(x);x.select();document.execCommand('copy');x.remove();}const o=b.textContent;b.textContent='Copied ✓';setTimeout(()=>b.textContent=o,1800);if(window.gtag)gtag('event','copy_iban');}));
+document.querySelectorAll('.tier').forEach(b=>b.addEventListener('click',()=>{if(window.gtag)gtag('event','tier_select',{value:+b.dataset.v});}));
+document.getElementById('waBtn').addEventListener('click',()=>{if(window.gtag)gtag('event','whatsapp_slip_click',{value:amount,giving_type:type});});
+update();
+</script>
+</body>
+</html>
