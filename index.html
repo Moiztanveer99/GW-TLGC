@@ -4,12 +4,12 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <!-- Analytics: add LCF's own GA4 tag here (tracking stays in LCF's account) -->
-<title>Donate Zakat to LCF Pakistan | Free Therapy, Hearing Care & Wheelchairs in Sindh</title>
-<meta name="description" content="Abilities Beyond Barriers. Give Zakat or Sadaqah to LCF Pakistan and fund free therapy, hearing diagnosis and wheelchairs for children and adults across Sindh. FBR tax-exempt, Shariah-verified Zakat.">
+<title>Sponsor a Child's Therapy in Karachi | Donate Zakat &amp; Sadaqah Online | LCF</title>
+<meta name="description" content="Donate Zakat or Sadaqah online to sponsor free speech therapy for children aged 1–5 at LCF's Neurodiversity Rehabilitation Center, Karachi. Speech delay therapy, occupational, behavioural and physiotherapy, free for families.">
 <link rel="icon" type="image/png" href="assets/favicon.png">
-<meta property="og:title" content="Abilities Beyond Barriers — Donate to LCF Pakistan">
-<meta property="og:description" content="Give Zakat or Sadaqah to The Life Changing Foundation: free therapy, hearing care and wheelchairs across Sindh.">
-<meta property="og:image" content="assets/impact-poster.jpg">
+<meta property="og:title" content="Sponsor a Child's Therapy — LCF Pakistan">
+<meta property="og:description" content="PKR 3,000 keeps a child aged 1–5 in free therapy for a week at NRC Karachi. Give Zakat or Sadaqah, one-time or monthly.">
+<meta property="og:image" content="assets/nrc-poster.jpg">
 <meta property="og:type" content="website">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;500;600;700&family=Noto+Nastaliq+Urdu:wght@500&display=swap" rel="stylesheet">
@@ -134,11 +134,16 @@ footer b{color:#fff}
 .made img{background:#fff;border-radius:8px;padding:4px}
 .logo img{border-radius:50%}
 .sticky{display:none}
+.freq{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.freq .chip{text-align:center}
+.tcards{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.tcards .gcard h3{font-size:21px;margin-bottom:6px}
+.reel{width:100%;max-width:340px;border-radius:18px;box-shadow:0 18px 40px rgba(0,0,0,.25);justify-self:center;display:block;background:#000}
 @media (max-width:900px){
   nav a:not(.btn){display:none}
   .hero .wrap,.zakat .wrap,.nrc .wrap,.mob{grid-template-columns:1fr}
   .hero h1{font-size:36px}
-  .stats,.grid4{grid-template-columns:1fr 1fr}
+  .stats,.grid4,.tcards{grid-template-columns:1fr 1fr}
   .trust .wrap{grid-template-columns:1fr 1fr}
   .t{border-right:0;border-bottom:1px solid var(--line)}
   .sticky{display:block;position:fixed;bottom:0;left:0;right:0;padding:12px 16px;background:#fff;border-top:1px solid var(--line);z-index:30}
@@ -148,7 +153,7 @@ footer b{color:#fff}
 </head>
 <body>
 
-<div class="concept"><b>Abilities Beyond Barriers</b> — campaign page by Greenwich University students (Greenwich Works) for The Life Changing Foundation. Bank details match LCF's official page: <a href="https://lcf.org.pk/donation/" style="color:#9fe6e8">lcf.org.pk/donation</a></div>
+<div class="concept"><b>Sponsor a Child's Therapy</b> — campaign page by Greenwich University students (Greenwich Works) for The Life Changing Foundation. Bank details match LCF's official page: <a href="https://lcf.org.pk/donation/" style="color:#9fe6e8">lcf.org.pk/donation</a></div>
 
 <header>
   <div class="wrap">
@@ -166,16 +171,16 @@ footer b{color:#fff}
 <div class="hero" id="give">
   <div class="wrap">
     <div>
-      <span class="eyebrow">♿ Abilities Beyond Barriers</span>
-      <h1>Disability isn't inability. <em>Lack of access is.</em></h1>
-      <p class="lead">Turn compassion into mobility and independence. Your Zakat or donation funds free therapy, hearing care and mobility aids for children and adults across Sindh.</p>
-      <p class="urdu">آپ کی شراکت سے یہ سفر مزید مضبوط بن سکتا ہے</p>
-      <div class="big"><b>24,165+</b><span>lives transformed across 8 districts of Sindh</span></div>
+      <span class="eyebrow">🧒 Sponsor a Child's Therapy</span>
+      <h1>Every child deserves a first word. <em>Therapy shouldn't stop.</em></h1>
+      <p class="lead">At LCF's Neurodiversity Rehabilitation Center (NRC) in KDA Scheme 33, Karachi, children aged 1–5 with autism, ADHD, speech delay and trauma get free speech, occupational, behavioural and physiotherapy. Your Zakat or Sadaqah keeps a child in therapy.</p>
+      <p class="urdu">آپ کا عطیہ ایک بچے کی تھراپی جاری رکھ سکتا ہے</p>
+      <div class="big"><b>80+</b><span>children in free therapy every week at NRC Karachi</span></div>
       <div class="stats">
-        <div class="stat"><b>1,311+</b><span>children in free rehabilitation</span></div>
-        <div class="stat"><b>356+</b><span>free BERA &amp; PTA hearing tests</span></div>
-        <div class="stat"><b>843+</b><span>disability certificates &amp; special CNICs</span></div>
-        <div class="stat"><b>207+</b><span>wheelchairs, hearing aids &amp; devices</span></div>
+        <div class="stat"><b>1–5</b><span>years old: the age when therapy helps most</span></div>
+        <div class="stat"><b>4</b><span>therapies: speech, occupational, behavioural, physio</span></div>
+        <div class="stat"><b>PKR 0</b><span>cost to families</span></div>
+        <div class="stat"><b>1,311+</b><span>children in LCF's free rehabilitation</span></div>
       </div>
     </div>
 
@@ -190,11 +195,17 @@ footer b{color:#fff}
         <button class="chip">General donation</button>
       </div>
 
+      <div class="label">How often</div>
+      <div class="types freq" id="freq">
+        <button class="chip on" data-f="one-time">One-time</button>
+        <button class="chip" data-f="monthly">Monthly sponsor</button>
+      </div>
+
       <div class="label">Amount (PKR)</div>
       <div class="tiers" id="tiers">
-        <button class="tier on" data-v="3000"><span class="ic">🗣️</span><div><b>PKR 3,000</b><span>Sponsors 1 week of speech or physiotherapy for a child</span></div></button>
-        <button class="tier" data-v="10000"><span class="ic">👂</span><div><b>PKR 10,000</b><span>Funds a complete early hearing diagnosis (BERA &amp; PTA)</span></div></button>
-        <button class="tier" data-v="25000"><span class="ic">♿</span><div><b>PKR 25,000</b><span>Provides a custom wheelchair or mobility aid</span></div></button>
+        <button class="tier on" data-v="3000"><span class="ic">🗣️</span><div><b>PKR 3,000</b><span>One week of therapy for a child at NRC Karachi</span></div></button>
+        <button class="tier" data-v="12000"><span class="ic">📅</span><div><b>PKR 12,000</b><span>One full month of therapy for a child</span></div></button>
+        <button class="tier" data-v="36000"><span class="ic">⭐</span><div><b>PKR 36,000</b><span>A complete three-month therapy plan</span></div></button>
         <div class="custom"><span>Rs</span><input id="customAmt" type="number" min="500" placeholder="Other amount" aria-label="Other amount in rupees"></div>
       </div>
 
@@ -204,7 +215,7 @@ footer b{color:#fff}
           <div class="iban"><code id="ibanTxt">PK82 UNIL 0109 0003 4455 8445</code><button class="copy" data-copy="PK82UNIL0109000344558445">Copy IBAN</button></div>
           <div class="iban"><code>A/C 0367344558445</code><button class="copy" data-copy="0367344558445">Copy A/C</button><span class="small">Branch code 0367 · SWIFT UNILPKKA</span></div></div></div>
         <div class="st"><div class="n">2</div><div><b>Send your slip on WhatsApp</b><div class="small">+92 300 0110575: your amount and giving type are filled in for you. Attach your slip.</div></div></div>
-        <div class="st"><div class="n">3</div><div><b>Get your receipt &amp; tax certificate</b><div class="small">Zakat is kept separate and receipted as Zakat.</div></div></div>
+        <div class="st"><div class="n">3</div><div><b>Get your receipt &amp; tax certificate</b><div class="small">Zakat is kept separate and receipted as Zakat. Monthly sponsors get a reminder each month.</div></div></div>
       </div>
 
       <a class="btn wa" id="waBtn" href="https://wa.me/923000110575" target="_blank" rel="noopener">Send slip on WhatsApp →</a>
@@ -225,15 +236,15 @@ footer b{color:#fff}
 <section id="impact">
   <div class="wrap">
     <div class="sec-head">
-      <div class="k">By the numbers</div>
-      <h2>24,165+ lives transformed across 8 districts of Sindh</h2>
-      <p>Free care delivered through LCF's centres in Karachi, Gambat and Hingorja, and through One-Window disability camps.</p>
+      <div class="k">What your gift pays for</div>
+      <h2>Free speech therapy and more for children in Karachi</h2>
+      <p>Private speech therapy in Karachi costs PKR 1,500–5,000 a session. At NRC, families pay nothing, because donors cover it.</p>
     </div>
-    <div class="grid4">
-      <div class="gcard"><b class="n">1,311+</b><p>Children enrolled in free rehabilitation in Karachi, Gambat &amp; Hingorja</p></div>
-      <div class="gcard"><b class="n">356+</b><p>Free BERA &amp; PTA hearing assessments conducted</p></div>
-      <div class="gcard"><b class="n">843+</b><p>Disability certificates &amp; special CNICs issued via One-Window camps</p></div>
-      <div class="gcard"><b class="n">207+</b><p>Wheelchairs, hearing aids &amp; mobility devices delivered</p></div>
+    <div class="tcards">
+      <div class="gcard"><h3>Speech therapy</h3><p>For speech delay and language difficulties: first words, then sentences, then conversation.</p></div>
+      <div class="gcard"><h3>Occupational therapy</h3><p>Everyday skills: holding a spoon or pencil, dressing, focus and sensory regulation.</p></div>
+      <div class="gcard"><h3>Behavioural therapy</h3><p>Support for autism and ADHD: routines, communication and calmer days at home.</p></div>
+      <div class="gcard"><h3>Physiotherapy</h3><p>Strength, balance and movement so children can sit, stand and walk with confidence.</p></div>
     </div>
   </div>
 </section>
@@ -244,9 +255,9 @@ footer b{color:#fff}
       <div class="sec-head" style="margin:0">
         <div class="k">Right here in Karachi</div>
         <h2>Free autism &amp; neurodiversity therapy</h2>
-        <p>At LCF's Neurodiversity Rehabilitation Center in KDA Scheme 33, 80+ children receive free therapy every week.</p>
+        <p>At LCF's Neurodiversity Rehabilitation Center in KDA Scheme 33, 80+ children aged 1–5 receive free therapy every week, for autism, ADHD, speech delay and trauma.</p>
       </div>
-      <div class="pills"><span class="pill">Speech</span><span class="pill">Occupational</span><span class="pill">Behavioural</span><span class="pill">Psychological</span></div>
+      <div class="pills"><span class="pill">Speech</span><span class="pill">Occupational</span><span class="pill">Behavioural</span><span class="pill">Physiotherapy</span></div>
       <a class="btn btn-o" href="#give">Sponsor a child's therapy — PKR 3,000</a>
     </div>
     <img class="poster" src="assets/nrc-poster.jpg" alt="Campaign poster: free autism and neurodiversity therapy at NRC Karachi" loading="lazy">
@@ -256,12 +267,12 @@ footer b{color:#fff}
 <section>
   <div class="wrap mob">
     <div>
-      <div class="k">Gift of mobility</div>
-      <blockquote style="margin-top:10px">"A wheelchair doesn't just move a body. It opens a life."</blockquote>
-      <p>Hundreds of children and adults with disabilities across Sindh are still waiting for basic mobility and hearing aids. Your gift restores independence.</p>
-      <a class="btn btn-o" href="#give">Gift mobility — PKR 25,000</a>
+      <div class="k">Become a monthly sponsor</div>
+      <blockquote style="margin-top:10px">"When therapy stops, progress stops."</blockquote>
+      <p>Most giving happens in Ramadan, but a child's therapy can't wait eleven months. PKR 12,000 a month keeps one child in therapy every week of the year. Sadaqah can be given any day.</p>
+      <a class="btn btn-o" href="#give" id="monthlyCta">Sponsor monthly — PKR 12,000</a>
     </div>
-    <img class="poster" src="assets/mobility-poster.jpg" alt="Campaign poster: disability isn't inability, lack of access is" loading="lazy">
+    <video class="reel" src="assets/ali-reel.mp4" poster="assets/ali-reel-poster.jpg" controls playsinline preload="none" aria-label="Animated story: Ali's first word (illustrative)"></video>
   </div>
 </section>
 
@@ -283,7 +294,10 @@ footer b{color:#fff}
 <section class="faq" id="faq">
   <div class="wrap">
     <div class="sec-head"><div class="k">Questions</div><h2>Before you give</h2></div>
-    <details open><summary>How do I get my tax certificate?</summary><p>WhatsApp your transfer slip to +92 300 0110575 and LCF sends your receipt and tax certificate back to you.</p></details>
+    <details open><summary>Is therapy at NRC really free?</summary><p>Yes. Children aged 1–5 receive speech, occupational, behavioural and physiotherapy at NRC, KDA Scheme 33, Karachi, at no cost to their families. Donations cover it.</p></details>
+    <details><summary>What is the best age to start speech therapy?</summary><p>Earlier is usually better, which is why NRC works with children from age 1 to 5. If your child has a speech delay, contact LCF and a therapist can assess them.</p></details>
+    <details><summary>Can I sponsor a child every month?</summary><p>Yes. Choose "Monthly sponsor", transfer PKR 12,000 (or any amount) and send your slip. LCF will remind you each month.</p></details>
+    <details><summary>How do I get my tax certificate?</summary><p>WhatsApp your transfer slip to +92 300 0110575 and LCF sends your receipt and tax certificate back to you.</p></details>
     <details><summary>How do I know my Zakat is used correctly?</summary><p>Choose "Zakat" when you send your slip. Zakat is kept separate from other donations and spent only on eligible recipients.</p></details>
     <details><summary>Can I give a different amount?</summary><p>Yes. Type any amount in "Other amount"; every rupee goes to the program you choose.</p></details>
     <details><summary>Can I donate from outside Pakistan?</summary><p>Yes, by international transfer to the same UBL account using its SWIFT code.</p></details>
@@ -301,12 +315,12 @@ footer b{color:#fff}
 <div class="sticky"><a class="btn btn-o" href="#give">Donate now</a></div>
 
 <script>
-let amount=3000, type='Zakat';
+let amount=3000, type='Zakat', freq='one-time';
 const fmt=v=>Number(v).toLocaleString('en-PK');
 function update(){
   document.getElementById('amtLbl').textContent='PKR '+fmt(amount);
   document.getElementById('waBtn').textContent=`Send slip on WhatsApp (${type}, PKR ${fmt(amount)}) →`;
-  const msg=`Assalam o Alaikum LCF, I have transferred PKR ${fmt(amount)} as ${type} to your UBL account. My transfer slip is attached. Please send my receipt.`;
+  const msg=`Assalam o Alaikum LCF, I have transferred PKR ${fmt(amount)} as ${type} for Child Therapy (NRC Karachi)${freq==='monthly'?' and would like to sponsor monthly':''}. My transfer slip is attached. Please send my receipt.`;
   document.getElementById('waBtn').href='https://wa.me/923000110575?text='+encodeURIComponent(msg);
 }
 function single(sel,cb){
@@ -315,7 +329,9 @@ function single(sel,cb){
   }));
 }
 single('#tiers .tier',b=>{amount=+b.dataset.v;document.getElementById('customAmt').value='';update();});
-single('#types .chip',b=>{type=b.textContent;update();});
+single('#types:not(.freq) .chip',b=>{type=b.textContent;update();});
+single('#freq .chip',b=>{freq=b.dataset.f;if(window.gtag)gtag('event','frequency_select',{frequency:freq});update();});
+document.getElementById('monthlyCta').addEventListener('click',()=>{document.querySelector('#freq [data-f=monthly]').click();document.querySelector('#tiers [data-v="12000"]').click();});
 document.getElementById('customAmt').addEventListener('input',e=>{const v=+e.target.value;if(v>0){amount=v;document.querySelectorAll('.tier').forEach(x=>x.classList.remove('on'));update();}});
 document.querySelectorAll('.copy').forEach(b=>b.addEventListener('click',async e=>{e.preventDefault();const t=b.dataset.copy;try{await navigator.clipboard.writeText(t);}catch(err){const x=document.createElement('textarea');x.value=t;document.body.appendChild(x);x.select();document.execCommand('copy');x.remove();}const o=b.textContent;b.textContent='Copied ✓';setTimeout(()=>b.textContent=o,1800);if(window.gtag)gtag('event','copy_iban');}));
 document.querySelectorAll('.tier').forEach(b=>b.addEventListener('click',()=>{if(window.gtag)gtag('event','tier_select',{value:+b.dataset.v});}));
